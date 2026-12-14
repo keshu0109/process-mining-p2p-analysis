@@ -1,0 +1,32 @@
+concept:name,cases_with_repeat
+Record Goods Receipt,11920
+Record Invoice Receipt,9584
+Clear Invoice,6510
+Vendor creates invoice,5245
+Record Service Entry Sheet,3564
+Change Quantity,2430
+Remove Payment Block,1089
+Change Approval for Purchase Order,858
+Change Price,851
+Cancel Invoice Receipt,399
+Change Delivery Indicator,266
+Cancel Goods Receipt,230
+Release Purchase Order,215
+SRM: In Transfer to Execution Syst.,214
+Vendor creates debit memo,150
+SRM: Ordered,136
+SRM: Created,136
+SRM: Awaiting Approval,136
+SRM: Document Completed,136
+SRM: Complete,136
+Delete Purchase Order Item,36
+SRM: Deleted,32
+Change Storage Location,29
+Block Purchase Order Item,14
+Cancel Subsequent Invoice,14
+Reactivate Purchase Order Item,13
+Update Order Confirmation,12
+Record Subsequent Invoice,6
+Receive Order Confirmation,4
+Set Payment Block,2
+Change Rejection Indicator,1
