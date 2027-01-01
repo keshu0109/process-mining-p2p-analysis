@@ -40,3 +40,21 @@ Notes: part of the invoice-to-payment wait may reflect payment terms rather than
 1. Install the libraries with: pip install -r requirements.txt
 2. Download the dataset into a data folder
 3. Run the notebooks in order
+
+## Process map
+The 10 most common paths, covering 59.6% of all cases. Boxes are activities, arrows show how many cases move from one step to the next.
+
+![Process map of the 10 most common paths](images/process_map_top10.png)
+
+## Recommendations
+1. Split the invoice-to-clearing wait (median about 36 days) into agreed payment terms and real delays, and review the cases that wait far longer than the median.
+2. Check why "Remove Payment Block" to "Clear Invoice" takes 36.3 days on average (49,399 times). Payment blocks may add delay; this needs to be confirmed.
+3. Look at the causes of rework for "3-way match, invoice after GR" items (31.9% rework), for example quantity and price changes.
+4. Review the cases where an invoice appears before the purchase order: 3,217 cases start with an invoice and 3,097 transitions go from "Vendor creates invoice" to "Create Purchase Order Item". These may be process deviations.
+
+## Limitations
+- The data has no payment terms, so delay and agreed waiting time cannot be separated.
+- Rework does not prove that it causes delay, because longer cases have more chances to repeat a step.
+- The 2-way match category has the highest rework rate (42.7%) but only 1,029 cases, so it should be read with care.
+- Consignment cases look fast (24.1 days on average), partly because many end at goods receipt without an invoice.
+- Exact duplicate rows were removed. The log has no event ID, so some may have been real repeated events.
